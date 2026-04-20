@@ -1,0 +1,23 @@
+column_name,value
+picname,name of image of statolith
+cal,calibration value for image J
+supplier,source of sample. CRITFC = Columbia River Inter-tribal Fish Commission; YNF = Yakama Nation Fisheries
+sample_id,unique identification for each lamprey and statolith
+life_stage,stage for sample: larval or FW (freshwater) juvenile
+type,"origin of sample, collected in the field (Wild) or hatchery"
+TL_cm,total length of lamprey in centimeters
+age_yr,total age of lamprey in years
+tank_id,tank at hatchery where sample was collected
+origin_system,river of origin for the lamprey
+stato_cond,condition of the statolith: 1 = excellent; 2 = good; and 3 = damaged 
+mass_mg,mass of statolith in milligrams
+stato_area_mm2,area of statolith in millimeters
+stato_area_micron2,area of statolith in microns
+stato_length_mm,length of statolith in millimeters
+stato_length_micron,length of statolith in microns
+stato_width_mm,width of statolith in millimeters
+stato_width_micron,width of statolith in microns
+stato_perimeter_mm,perimeter of statolith in millimeters
+stato_perimeter_micron,perimeter of statolith in microns
+stato_mean_radii_mm,mean radius of statolith in millimeters
+stato_meanradii_micron,mean radius of statolith in microns
